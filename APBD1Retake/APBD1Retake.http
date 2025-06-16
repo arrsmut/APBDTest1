@@ -1,0 +1,6 @@
+@APBD1Retake_HostAddress = http://localhost:5298
+
+GET {{APBD1Retake_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
